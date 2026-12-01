@@ -1,0 +1,1311 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+  <Name>WBS_Scrum_8Sprint_SaharaMedCare.xml</Name>
+  <Title>WBS Scrum 8 Sprint - SaharaMedCare (QL05-W)</Title>
+  <Manager>Nguyễn Ngọc Khương</Manager>
+  <StartDate>2026-11-17T08:00:00</StartDate>
+  <FinishDate>2027-01-11T17:00:00</FinishDate>
+  <CurrencySymbol>VNĐ</CurrencySymbol>
+  <DefaultStandardRate>30000</DefaultStandardRate>
+  <Tasks>
+    <Task>
+      <UID>1</UID>
+      <ID>1</ID>
+      <Name>Dự án SaharaMedCare (Scrum 8 Sprint - QL05-W)</Name>
+      <WBS>0</WBS>
+      <OutlineLevel>0</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT448H0M0S</Duration>
+      <Work>PT480H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>Đồ án Quản lý Dự án CNTT - Nhóm 3 Sahara</Notes>
+    </Task>
+    <Task>
+      <UID>2</UID>
+      <ID>2</ID>
+      <Name>EPIC 1: Khảo sát hiện trạng, quy trình nghiệp vụ &amp; khởi tạo dự án</Name>
+      <WBS>1</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Epic] [Sprint 1] Tìm hiểu quy trình trả KQ cận lâm sàng, thu thập biểu mẫu, phỏng vấn, tra Google, dùng AI, quan sát &amp; khởi tạo dự án.</Notes>
+    </Task>
+    <Task>
+      <UID>3</UID>
+      <ID>3</ID>
+      <Name>Story 1.1: Khảo sát quy trình khám &amp; trả kết quả cận lâm sàng (LIS/RIS)</Name>
+      <WBS>1.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-20T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Story] [Sprint 1] Khảo sát thực tế quy trình bệnh viện để xác định đúng bài toán và các biểu mẫu cần số hóa.</Notes>
+    </Task>
+    <Task>
+      <UID>4</UID>
+      <ID>4</ID>
+      <Name>Task 1.1.1: Khảo sát đa kênh (Xem quy trình, Phỏng vấn, Nhật ký, Google, AI, Quan sát)</Name>
+      <WBS>1.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-19T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 1] Thu thập dữ liệu đầu vào từ quy trình bệnh viện thực tế và chuẩn hóa dữ liệu ẩn danh.</Notes>
+    </Task>
+    <Task>
+      <UID>5</UID>
+      <ID>5</ID>
+      <Name>Xem quy trình, quan sát thực tế &amp; ghi nhật ký khảo sát luồng lấy mẫu - trả kết quả</Name>
+      <WBS>1.1.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-18T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 1] Đầu ra: Nhật ký khảo sát quy trình 3 bước (Tiếp nhận mẫu -&gt; Đang phân tích -&gt; Hoàn tất).</Notes>
+    </Task>
+    <Task>
+      <UID>6</UID>
+      <ID>6</ID>
+      <Name>Phỏng vấn nghiệp vụ (Bệnh nhân/Bác sĩ/KTV), tra cứu Google &amp; dùng AI tổng hợp chỉ số y khoa</Name>
+      <WBS>1.1.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-18T08:00:00</Start>
+      <Finish>2026-11-19T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 1] Đầu ra: Biên bản phỏng vấn, 5 hồ sơ mẫu ẩn danh (BN2026-089...), ngưỡng chỉ số &amp; bảng giá BHYT.</Notes>
+      <PredecessorLink><PredecessorUID>5</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>7</UID>
+      <ID>7</ID>
+      <Name>Task 1.1.2: Chuẩn hóa biểu mẫu, nội dung chức năng &amp; vẽ sơ đồ tổng quát/nghiệp vụ</Name>
+      <WBS>1.1.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-19T08:00:00</Start>
+      <Finish>2026-11-21T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 1] Tổng hợp tài liệu khảo sát thành biểu mẫu chuẩn, danh sách chức năng &amp; sơ đồ.</Notes>
+    </Task>
+    <Task>
+      <UID>8</UID>
+      <ID>8</ID>
+      <Name>Tổng hợp các biểu mẫu (Phiếu chỉ định, Phiếu KQ Bộ Y tế, Bảng giá BHYT) &amp; nội dung chức năng</Name>
+      <WBS>1.1.2.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-19T08:00:00</Start>
+      <Finish>2026-11-20T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 1] Đầu ra: Bộ biểu mẫu chuẩn hóa &amp; Bảng danh sách chức năng YC01–YC09.</Notes>
+      <PredecessorLink><PredecessorUID>6</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>9</UID>
+      <ID>9</ID>
+      <Name>Vẽ Sơ đồ tổng quát hệ thống &amp; Sơ đồ luồng nghiệp vụ (Business Process Diagram)</Name>
+      <WBS>1.1.2.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-20T08:00:00</Start>
+      <Finish>2026-11-21T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 1] Đầu ra: Sơ đồ tổng quát hệ thống SaharaMedCare &amp; Sơ đồ nghiệp vụ tra cứu/duyệt kết quả.</Notes>
+      <PredecessorLink><PredecessorUID>8</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>10</UID>
+      <ID>10</ID>
+      <Name>Story 1.2: Khởi tạo Tôn chỉ dự án &amp; Môi trường làm việc Scrum (GitHub, Jira)</Name>
+      <WBS>1.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Story] [Sprint 1] Thiết lập công cụ quản lý mã nguồn và tiến độ cho 3 thành viên.</Notes>
+    </Task>
+    <Task>
+      <UID>11</UID>
+      <ID>11</ID>
+      <Name>Task 1.2.1: Lập Tôn chỉ dự án (Project Charter) &amp; thiết lập Repo GitHub / Board Jira</Name>
+      <WBS>1.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 1] Chốt phạm vi, vai trò, nhánh Git và 8 Sprint trên Jira.</Notes>
+    </Task>
+    <Task>
+      <UID>12</UID>
+      <ID>12</ID>
+      <Name>Soạn thảo &amp; ký duyệt Tôn chỉ dự án (Project Charter - Mốc M1)</Name>
+      <WBS>1.2.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 1] Đầu ra: File Project Charter có chữ ký 3 thành viên.</Notes>
+      <PredecessorLink><PredecessorUID>9</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>13</UID>
+      <ID>13</ID>
+      <Name>Thiết lập GitHub (main, develop, feat/*), .gitignore &amp; Board Jira 8 Sprint</Name>
+      <WBS>1.2.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 1] Đầu ra: Repo GitHub SaharaMedCare &amp; Jira Backlog.</Notes>
+      <PredecessorLink><PredecessorUID>12</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>14</UID>
+      <ID>14</ID>
+      <Name>EPIC 2: Phân tích nghiệp vụ (UML) &amp; Phân tích kỹ thuật (CSDL, UI/UX, FE, BE, API, AI)</Name>
+      <WBS>2</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Epic] [Sprint 2] Mô hình hóa toàn bộ hệ thống bằng 5 sơ đồ UML và đặc tả yêu cầu cho các lớp kỹ thuật.</Notes>
+      <PredecessorLink><PredecessorUID>2</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>15</UID>
+      <ID>15</ID>
+      <Name>Story 2.1: Phân tích hướng đối tượng &amp; luồng nghiệp vụ bằng UML</Name>
+      <WBS>2.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-27T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Story] [Sprint 2] Xây dựng đầy đủ 5 sơ đồ phân tích: Use Case, Sequence, Activity, Relationship, Class Diagram.</Notes>
+    </Task>
+    <Task>
+      <UID>16</UID>
+      <ID>16</ID>
+      <Name>Task 2.1.1: Vẽ và đặc tả các sơ đồ Use Case, Activity &amp; Sequence</Name>
+      <WBS>2.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-26T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 2] Mô hình hóa tác nhân (Bệnh nhân, Bác sĩ/KTV, Admin, AI) và luồng tương tác.</Notes>
+    </Task>
+    <Task>
+      <UID>17</UID>
+      <ID>17</ID>
+      <Name>Vẽ Use Case Diagram tổng quát/chi tiết &amp; viết &gt;= 25 User Story (YC01–YC09)</Name>
+      <WBS>2.1.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-25T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Use Case Diagram + Product Backlog &gt;= 25 User Story kèm tiêu chí chấp nhận.</Notes>
+      <PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>18</UID>
+      <ID>18</ID>
+      <Name>Vẽ Activity Diagram &amp; Sequence Diagram (Tra cứu KQ, Đăng nhập JWT, Duyệt KQ Realtime, Hỏi AI)</Name>
+      <WBS>2.1.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-25T08:00:00</Start>
+      <Finish>2026-11-26T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Bộ sơ đồ Activity &amp; Sequence cho 4 luồng nghiệp vụ cốt lõi.</Notes>
+      <PredecessorLink><PredecessorUID>17</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>19</UID>
+      <ID>19</ID>
+      <Name>Task 2.1.2: Vẽ sơ đồ Relationship (ERD logic) &amp; Class Diagram hệ thống</Name>
+      <WBS>2.1.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-25T08:00:00</Start>
+      <Finish>2026-11-27T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 2] Xác định thực thể dữ liệu và cấu trúc lớp Backend/Frontend.</Notes>
+    </Task>
+    <Task>
+      <UID>20</UID>
+      <ID>20</ID>
+      <Name>Phân tích Relationship Diagram (ERD logic 11 thực thể &amp; khóa ngoại)</Name>
+      <WBS>2.1.2.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-25T08:00:00</Start>
+      <Finish>2026-11-26T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Sơ đồ Relationship chuẩn hóa 3NF (patients, doctors, users, lab_orders, lab_test_results...).</Notes>
+      <PredecessorLink><PredecessorUID>18</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>21</UID>
+      <ID>21</ID>
+      <Name>Vẽ Class Diagram (Mô hình lớp Controllers, Models, Services, Middleware)</Name>
+      <WBS>2.1.2.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-27T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Sơ đồ Class Diagram đầy đủ thuộc tính và phương thức.</Notes>
+      <PredecessorLink><PredecessorUID>20</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>22</UID>
+      <ID>22</ID>
+      <Name>Story 2.2: Phân tích yêu cầu CSDL, UI/UX, Frontend, Backend, API, AI &amp; Guardrails</Name>
+      <WBS>2.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Story] [Sprint 2] Chốt phạm vi kỹ thuật, quy tắc an toàn y khoa AI và kế hoạch Baseline (M2).</Notes>
+    </Task>
+    <Task>
+      <UID>23</UID>
+      <ID>23</ID>
+      <Name>Task 2.2.1: Phân tích đặc tả API, CSDL, cơ chế Dual-Mode &amp; AI Guardrails</Name>
+      <WBS>2.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 2] Định nghĩa hợp đồng API giữa FE-BE và quy tắc an toàn Chatbot AI.</Notes>
+    </Task>
+    <Task>
+      <UID>24</UID>
+      <ID>24</ID>
+      <Name>Phân tích quy tắc an toàn y khoa (Guardrails) &amp; bộ kịch bản hỏi đáp AI Chatbot</Name>
+      <WBS>2.2.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Tài liệu Guardrails (cảnh báo không thay thế bác sĩ) &amp; WBS/Scope/Risk Register.</Notes>
+      <PredecessorLink><PredecessorUID>21</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>25</UID>
+      <ID>25</ID>
+      <Name>Phân tích kiến trúc CSDL, RESTful API, Socket.IO &amp; tích hợp Gemini API</Name>
+      <WBS>2.2.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Tài liệu đặc tả API Endpoints, JWT Auth &amp; cơ chế Dual-Mode (MySQL + Mock).</Notes>
+      <PredecessorLink><PredecessorUID>24</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>26</UID>
+      <ID>26</ID>
+      <Name>Phân tích luồng trải nghiệm UI/UX &amp; danh sách màn hình/component Frontend React</Name>
+      <WBS>2.2.1.3</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Sơ đồ luồng màn hình (User Flow) cho Bệnh nhân và Bác sĩ/KTV.</Notes>
+      <PredecessorLink><PredecessorUID>25</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>27</UID>
+      <ID>27</ID>
+      <Name>EPIC 3: Thiết kế Database (MySQL), UI/UX (Figma) &amp; Kiến trúc Frontend/Backend</Name>
+      <WBS>3</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Epic] [Sprint 2 – Sprint 3] Thiết kế chi tiết bảng dữ liệu, giao diện Figma đầy đủ màn hình và khung kiến trúc mã nguồn.</Notes>
+      <PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>28</UID>
+      <ID>28</ID>
+      <Name>Story 3.1: Thiết kế Cơ sở dữ liệu MySQL &amp; Kiến trúc hệ thống Backend/Frontend</Name>
+      <WBS>3.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Story] [Sprint 2] Hoàn thiện schema 11 bảng, seed dữ liệu y khoa và kiến trúc phân tầng.</Notes>
+    </Task>
+    <Task>
+      <UID>29</UID>
+      <ID>29</ID>
+      <Name>Task 3.1.1: Thiết kế Database MySQL 11 bảng (schema.sql) &amp; bộ dữ liệu mẫu (seed.sql)</Name>
+      <WBS>3.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 2] Thiết kế khóa chính, khóa ngoại, index, enum trạng thái 3 bước.</Notes>
+    </Task>
+    <Task>
+      <UID>30</UID>
+      <ID>30</ID>
+      <Name>Thiết kế bảng schema.sql (11 bảng gồm patients, doctors, users, lab_orders, ai_chat_*)</Name>
+      <WBS>3.1.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-29T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: File server/src/models/schema.sql hoàn chỉnh.</Notes>
+      <PredecessorLink><PredecessorUID>26</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>31</UID>
+      <ID>31</ID>
+      <Name>Thiết kế kiến trúc Backend (Routes-Controllers-Middlewares-Sockets) &amp; Frontend Component Tree</Name>
+      <WBS>3.1.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-29T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Cấu trúc thư mục server/ và client/ chuẩn tách biệt.</Notes>
+      <PredecessorLink><PredecessorUID>30</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>32</UID>
+      <ID>32</ID>
+      <Name>Story 3.2: Thiết kế UI/UX &amp; Prototype trên Figma</Name>
+      <WBS>3.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Story] [Sprint 2 – Sprint 3] Thiết kế toàn bộ giao diện cổng tra cứu, thước đo Range Bar, CĐHA, mẫu in và Portal Bác sĩ.</Notes>
+    </Task>
+    <Task>
+      <UID>33</UID>
+      <ID>33</ID>
+      <Name>Task 3.2.1: Thiết kế Wireframe &amp; UI Figma các màn hình tra cứu, xem ảnh, mẫu in &amp; AI</Name>
+      <WBS>3.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Task] [Sprint 2 – Sprint 3] Hoàn thiện Design System (màu y tế, typography) và Prototype.</Notes>
+    </Task>
+    <Task>
+      <UID>34</UID>
+      <ID>34</ID>
+      <Name>Thiết kế Figma cổng tra cứu LookupHero 3 bước, Range Bar 3 vùng, Risk Card &amp; AuthModal</Name>
+      <WBS>3.2.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 2] Đầu ra: Prototype Figma luồng Bệnh nhân (Mốc M2).</Notes>
+      <PredecessorLink><PredecessorUID>31</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>35</UID>
+      <ID>35</ID>
+      <Name>Thiết kế Figma Trình xem ảnh CĐHA, Mẫu in Bộ Y tế, Bảng giá BHYT, Widget AI &amp; Portal Bác sĩ</Name>
+      <WBS>3.2.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-29T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT48H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Subtask] [Sprint 2 – Sprint 3] Đầu ra: Bộ UI Figma đầy đủ các phân hệ (bao gồm màn hình Bác sĩ duyệt kết quả).</Notes>
+      <PredecessorLink><PredecessorUID>34</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>36</UID>
+      <ID>36</ID>
+      <Name>EPIC 4: Lập trình Backend (Node.js/MySQL/AI) &amp; Frontend (React 19/Tailwind/Socket)</Name>
+      <WBS>4</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT208H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Epic] [Sprint 3 – Sprint 6] Hiện thực hóa toàn bộ API, CSDL, tích hợp Google Gemini AI và giao diện Web SaharaMedCare.</Notes>
+      <PredecessorLink><PredecessorUID>27</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>37</UID>
+      <ID>37</ID>
+      <Name>Story 4.1: Lập trình Backend, CSDL Dual-Mode, Auth JWT, Socket.IO &amp; Tích hợp Gemini AI</Name>
+      <WBS>4.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT168H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Story] [Sprint 3 – Sprint 5] Xây dựng server API bảo mật, tự dò cổng MySQL 3306/3307 và Chatbot AI y khoa.</Notes>
+    </Task>
+    <Task>
+      <UID>38</UID>
+      <ID>38</ID>
+      <Name>Task 4.1.1: Code hạ tầng DB Dual-Mode, API Tra cứu, Danh mục BHYT &amp; Socket.IO Server</Name>
+      <WBS>4.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-07T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 3] Đã triển khai trong server/src/config/db.js, seed.js, controllers &amp; sockets.</Notes>
+    </Task>
+    <Task>
+      <UID>39</UID>
+      <ID>39</ID>
+      <Name>Code db.js tự động dò cổng 3306/3307, seed.js &amp; các API /catalog, /doctors, /patients/lookup, /lab-results</Name>
+      <WBS>4.1.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT20H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 3] Đầu ra: Server Express Dual-Mode chạy mượt trên mọi máy trong nhóm.</Notes>
+      <PredecessorLink><PredecessorUID>35</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>40</UID>
+      <ID>40</ID>
+      <Name>Code Socket.IO Server (labStatusSocket.js) phát sự kiện order_status_updated theo room</Name>
+      <WBS>4.1.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-04T08:00:00</Start>
+      <Finish>2026-12-07T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 3] Đầu ra: Realtime WebSocket đồng bộ trạng thái 3 bước tức thì.</Notes>
+      <PredecessorLink><PredecessorUID>39</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>41</UID>
+      <ID>41</ID>
+      <Name>Task 4.1.2: Code Xác thực JWT (Auth), Phân quyền Bác sĩ &amp; Tích hợp Google Gemini API thật</Name>
+      <WBS>4.1.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Task] [Sprint 4 – Sprint 5] Bảo vệ API ghi/duyệt theo vai trò và nối Gemini API kèm Guardrails.</Notes>
+    </Task>
+    <Task>
+      <UID>42</UID>
+      <ID>42</ID>
+      <Name>Code authController, authMiddleware (verifyToken, requireDoctor) &amp; API ghi/duyệt phiếu Bác sĩ</Name>
+      <WBS>4.1.2.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-12T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT20H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 4] Đầu ra: API /api/auth/* (register, login, me) &amp; phân quyền PATIENT/DOCTOR/ADMIN.</Notes>
+      <PredecessorLink><PredecessorUID>40</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>43</UID>
+      <ID>43</ID>
+      <Name>Tích hợp Google Gemini API thật vào chatbotController.js kèm Guardrails &amp; lưu bảng ai_chat_*</Name>
+      <WBS>4.1.2.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 4 – Sprint 5] Đầu ra: Sahara AI Copilot tư vấn theo chỉ số xét nghiệm thật, phản hồi &lt;= 5s.</Notes>
+      <PredecessorLink><PredecessorUID>42</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>44</UID>
+      <ID>44</ID>
+      <Name>Story 4.2: Lập trình Frontend React 19 (Cổng tra cứu, CĐHA, Mẫu in, Portal Bác sĩ &amp; Socket Client)</Name>
+      <WBS>4.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT208H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Story] [Sprint 3 – Sprint 6] Xây dựng toàn bộ giao diện người dùng cho Bệnh nhân và Bác sĩ/KTV Lab.</Notes>
+    </Task>
+    <Task>
+      <UID>45</UID>
+      <ID>45</ID>
+      <Name>Task 4.2.1: Code khung React, Cổng tra cứu, Range Bar, CĐHA, Mẫu in Bộ Y tế &amp; AuthModal</Name>
+      <WBS>4.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-14T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Task] [Sprint 3 – Sprint 4] Hoàn thiện các màn hình dành cho Bệnh nhân và tra cứu nhanh.</Notes>
+    </Task>
+    <Task>
+      <UID>46</UID>
+      <ID>46</ID>
+      <Name>Code LookupHero, LabResultDashboard (Range Bar 3 vùng), RiskAnalysisCard, PriceCatalogModal, GuideModal</Name>
+      <WBS>4.2.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-07T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 3] Đầu ra: Giao diện tra cứu &amp; phân tích chỉ số hoàn chỉnh.</Notes>
+      <PredecessorLink><PredecessorUID>43</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>47</UID>
+      <ID>47</ID>
+      <Name>Code ImagingViewerModal (Zoom/Rotate/Invert), PrintReportView (@media print), AuthModal &amp; AIChatbotWidget</Name>
+      <WBS>4.2.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-14T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 4] Đầu ra: Trình xem ảnh CĐHA, phiếu in Bộ Y tế, đăng nhập/đăng ký &amp; khung chat AI.</Notes>
+      <PredecessorLink><PredecessorUID>46</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>48</UID>
+      <ID>48</ID>
+      <Name>Task 4.2.2: Code Portal Bác sĩ/KTV Lab &amp; Kết nối Socket.IO Client Realtime</Name>
+      <WBS>4.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT96H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Task] [Sprint 5 – Sprint 6] Cho phép Bác sĩ nhập chỉ số/ảnh, duyệt phiếu &amp; cập nhật tức thì sang màn hình Bệnh nhân.</Notes>
+    </Task>
+    <Task>
+      <UID>49</UID>
+      <ID>49</ID>
+      <Name>Code giao diện Portal Bác sĩ/KTV (tạo phiếu, nhập chỉ số, gắn ảnh CĐHA, bấm Duyệt COMPLETED)</Name>
+      <WBS>4.2.2.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 5] Đầu ra: Component DoctorPortal.jsx kết nối các API có requireDoctor.</Notes>
+      <PredecessorLink><PredecessorUID>47</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>50</UID>
+      <ID>50</ID>
+      <Name>Gắn socket.io-client vào LookupHero &amp; tối ưu Responsive Mobile (làm bù 26/12)</Name>
+      <WBS>4.2.2.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-22T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 6] Đầu ra: Stepper 3 bước tự động nhảy trạng thái realtime không cần F5.</Notes>
+      <PredecessorLink><PredecessorUID>49</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>51</UID>
+      <ID>51</ID>
+      <Name>EPIC 5: Kiểm thử phần mềm (Automation Tool + Manual Test + Kiểm thử AI + UAT)</Name>
+      <WBS>5</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT168H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Epic] [Sprint 4 – Sprint 7] Kết hợp kiểm thử tự động bằng script/tool và kiểm thử thủ công (Manual) với người dùng thật.</Notes>
+      <PredecessorLink><PredecessorUID>36</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>52</UID>
+      <ID>52</ID>
+      <Name>Story 5.1: Kiểm thử tự động bằng Tool &amp; Kiểm thử chức năng/bảo mật bằng tay (Manual)</Name>
+      <WBS>5.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-28T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Story] [Sprint 4 – Sprint 6] Đảm bảo 100% API hoạt động đúng, không lọt quyền giữa Bệnh nhân và Bác sĩ.</Notes>
+    </Task>
+    <Task>
+      <UID>53</UID>
+      <ID>53</ID>
+      <Name>Task 5.1.1: Chạy kiểm thử tự động API (Tool) &amp; Test giao diện/phân quyền bằng tay (Manual)</Name>
+      <WBS>5.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-28T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>50</PercentComplete>
+      <Notes>[Task] [Sprint 4 – Sprint 6] Thực thi bộ test tích hợp và rà soát toàn bộ ngưỡng Range Bar.</Notes>
+    </Task>
+    <Task>
+      <UID>54</UID>
+      <ID>54</ID>
+      <Name>[Bằng Tool] Viết &amp; chạy bộ test tự động server/test/api-test.js (17 test case) + Postman/Lighthouse</Name>
+      <WBS>5.1.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>100</PercentComplete>
+      <Notes>[Subtask] [Sprint 4 – Sprint 5] Đầu ra: Kết quả npm run test:api Pass 17/17 (100%), tải trang &lt;= 3s.</Notes>
+      <PredecessorLink><PredecessorUID>50</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>55</UID>
+      <ID>55</ID>
+      <Name>[Bằng Tay] Test thủ công phân quyền JWT (Luật BVDLCN 2025) &amp; &gt;= 20 kịch bản ngưỡng Range Bar/In phiếu</Name>
+      <WBS>5.1.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-22T08:00:00</Start>
+      <Finish>2026-12-28T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 6] Đầu ra: Báo cáo Test Case Excel &amp; Log lỗi trên Jira (0 lỗi nghiêm trọng).</Notes>
+      <PredecessorLink><PredecessorUID>54</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>56</UID>
+      <ID>56</ID>
+      <Name>Story 5.2: Kiểm thử chất lượng Chatbot AI &amp; Kiểm thử chấp nhận người dùng (UAT)</Name>
+      <WBS>5.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Story] [Sprint 7] Đánh giá độ chính xác của Gemini AI và mức độ hài lòng của người dùng thực tế.</Notes>
+    </Task>
+    <Task>
+      <UID>57</UID>
+      <ID>57</ID>
+      <Name>Task 5.2.1: Kiểm thử 40 câu hỏi AI &amp; Tổ chức UAT với &gt;= 10 người dùng đại diện</Name>
+      <WBS>5.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Task] [Sprint 7] Đo độ chính xác AI, thời gian phản hồi và khảo sát UAT trên môi trường VPS thật.</Notes>
+    </Task>
+    <Task>
+      <UID>58</UID>
+      <ID>58</ID>
+      <Name>[Bằng Tay] Test Chatbot AI với bộ 40 câu hỏi y khoa thực tế (độ chính xác &gt;= 80%, &lt;= 5s)</Name>
+      <WBS>5.2.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 7] Đầu ra: Báo cáo đánh giá Sahara AI Copilot &amp; Guardrails.</Notes>
+      <PredecessorLink><PredecessorUID>55</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>59</UID>
+      <ID>59</ID>
+      <Name>[Bằng Tay] Tổ chức UAT &gt;= 10 người dùng (Bệnh nhân, Bác sĩ giả lập) trên bản live VPS (Mốc M5)</Name>
+      <WBS>5.2.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-02T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 7] Đầu ra: Phiếu khảo sát UAT đạt &gt;= 4/5 điểm, xem kết quả &lt; 2 phút.</Notes>
+      <PredecessorLink><PredecessorUID>58</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>60</UID>
+      <ID>60</ID>
+      <Name>EPIC 6: Triển khai (Deploy) lên VPS, Đóng gói v1.0, Tài liệu &amp; Bảo vệ đồ án</Name>
+      <WBS>6</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Epic] [Sprint 7 – Sprint 8] Đưa hệ thống lên môi trường Production thật, sửa lỗi sau UAT, viết tài liệu và bảo vệ.</Notes>
+      <PredecessorLink><PredecessorUID>51</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>61</UID>
+      <ID>61</ID>
+      <Name>Story 6.1: Deploy Production trên VPS (Ubuntu + Nginx + SSL + MySQL + PM2)</Name>
+      <WBS>6.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Story] [Sprint 7] Cấu hình server thật, tên miền, bảo mật HTTPS và vận hành song song với môi trường Local.</Notes>
+    </Task>
+    <Task>
+      <UID>62</UID>
+      <ID>62</ID>
+      <Name>Task 6.1.1: Cài đặt môi trường VPS, Database thật, Backend PM2 &amp; Frontend Build</Name>
+      <WBS>6.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Task] [Sprint 7] Đưa phiên bản v1.0-rc chạy live phục vụ UAT.</Notes>
+    </Task>
+    <Task>
+      <UID>63</UID>
+      <ID>63</ID>
+      <Name>Cài đặt VPS Ubuntu, MySQL Production, import schema/seed &amp; cấu hình biến .env bảo mật</Name>
+      <WBS>6.1.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-30T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 7] Đầu ra: Database Production hoạt động ổn định trên VPS.</Notes>
+      <PredecessorLink><PredecessorUID>59</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>64</UID>
+      <ID>64</ID>
+      <Name>Build Frontend (npm run build), cấu hình Nginx Reverse Proxy, PM2 &amp; SSL HTTPS cho tên miền</Name>
+      <WBS>6.1.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-30T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 7] Đầu ra: Website SaharaMedCare chạy live qua HTTPS (bản v1.0-rc).</Notes>
+      <PredecessorLink><PredecessorUID>63</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>65</UID>
+      <ID>65</ID>
+      <Name>Story 6.2: Sửa lỗi sau UAT, Đóng gói tag v1.0, Tài liệu, Slide &amp; Video Bảo vệ</Name>
+      <WBS>6.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Story] [Sprint 8] Hoàn thiện sản phẩm cuối cùng và hồ sơ báo cáo môn học (Mốc M6).</Notes>
+    </Task>
+    <Task>
+      <UID>66</UID>
+      <ID>66</ID>
+      <Name>Task 6.2.1: Fix bug sau UAT, tag v1.0 &amp; viết bộ tài liệu hướng dẫn/báo cáo cuối kỳ</Name>
+      <WBS>6.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT0H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Task] [Sprint 8] Chốt mã nguồn chính thức và hoàn thiện hồ sơ bàn giao.</Notes>
+    </Task>
+    <Task>
+      <UID>67</UID>
+      <ID>67</ID>
+      <Name>Fix bug Backend/UI sau UAT, tối ưu hiệu năng &amp; phát hành tag v1.0 trên GitHub + VPS</Name>
+      <WBS>6.2.1.1</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-07T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 8] Đầu ra: Phiên bản chính thức v1.0 ổn định.</Notes>
+      <PredecessorLink><PredecessorUID>64</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>68</UID>
+      <ID>68</ID>
+      <Name>Viết Tài liệu hướng dẫn cài đặt (Admin) &amp; Hướng dẫn sử dụng (Bệnh nhân/Bác sĩ)</Name>
+      <WBS>6.2.1.2</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-09T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 8] Đầu ra: Bộ tài liệu hướng dẫn PDF/Word hoàn chỉnh.</Notes>
+      <PredecessorLink><PredecessorUID>67</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>69</UID>
+      <ID>69</ID>
+      <Name>Thiết kế Slide thuyết trình &amp; Quay Video demo 5–7 phút đầy đủ luồng nghiệp vụ</Name>
+      <WBS>6.2.1.3</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-08T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 8] Đầu ra: Slide PowerPoint + Video Demo MP4 sẵn sàng bảo vệ.</Notes>
+      <PredecessorLink><PredecessorUID>68</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>70</UID>
+      <ID>70</ID>
+      <Name>Tổng hợp Báo cáo cuối kỳ, chỉ số EVM (SPI/CPI), Bài học kinh nghiệm &amp; Bảo vệ đồ án (Mốc M6)</Name>
+      <WBS>6.2.1.4</WBS>
+      <OutlineLevel>4</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <PercentComplete>0</PercentComplete>
+      <Notes>[Subtask] [Sprint 8] Đầu ra: Báo cáo tổng kết cuối kỳ Word/PDF &amp; Bảo vệ ngày 11/01/2027.</Notes>
+      <PredecessorLink><PredecessorUID>69</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+  </Tasks>
+  <Resources>
+    <Resource><UID>1</UID><ID>1</ID><Name>Nguyễn Ngọc Khương</Name><Initials>NK</Initials><StandardRate>30000</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+    <Resource><UID>2</UID><ID>2</ID><Name>Nguyễn Thế Ngọc</Name><Initials>TN</Initials><StandardRate>30000</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+    <Resource><UID>3</UID><ID>3</ID><Name>Nguyễn Quốc Anh</Name><Initials>QA</Initials><StandardRate>30000</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+  </Resources>
+  <Assignments>
+    <Assignment>
+      <UID>1</UID>
+      <TaskUID>5</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>2</UID>
+      <TaskUID>6</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>3</UID>
+      <TaskUID>8</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>4</UID>
+      <TaskUID>9</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>5</UID>
+      <TaskUID>12</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>6</UID>
+      <TaskUID>13</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>7</UID>
+      <TaskUID>17</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>8</UID>
+      <TaskUID>18</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>9</UID>
+      <TaskUID>20</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>10</UID>
+      <TaskUID>21</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>11</UID>
+      <TaskUID>24</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>12</UID>
+      <TaskUID>25</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>13</UID>
+      <TaskUID>26</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>14</UID>
+      <TaskUID>30</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>15</UID>
+      <TaskUID>31</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>16</UID>
+      <TaskUID>34</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>17</UID>
+      <TaskUID>35</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>18</UID>
+      <TaskUID>39</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT20H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>19</UID>
+      <TaskUID>40</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>20</UID>
+      <TaskUID>42</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT20H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>21</UID>
+      <TaskUID>43</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT24H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>22</UID>
+      <TaskUID>46</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT24H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>23</UID>
+      <TaskUID>47</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT24H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>24</UID>
+      <TaskUID>49</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT24H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>25</UID>
+      <TaskUID>50</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>26</UID>
+      <TaskUID>54</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>27</UID>
+      <TaskUID>54</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>28</UID>
+      <TaskUID>55</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>29</UID>
+      <TaskUID>58</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>30</UID>
+      <TaskUID>59</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>31</UID>
+      <TaskUID>59</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>32</UID>
+      <TaskUID>63</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>33</UID>
+      <TaskUID>64</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT12H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>34</UID>
+      <TaskUID>67</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>35</UID>
+      <TaskUID>67</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT8H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>36</UID>
+      <TaskUID>68</TaskUID>
+      <ResourceUID>2</ResourceUID>
+      <Units>1</Units>
+      <Work>PT6H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>37</UID>
+      <TaskUID>68</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT6H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>38</UID>
+      <TaskUID>69</TaskUID>
+      <ResourceUID>3</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+    <Assignment>
+      <UID>39</UID>
+      <TaskUID>70</TaskUID>
+      <ResourceUID>1</ResourceUID>
+      <Units>1</Units>
+      <Work>PT16H0M0S</Work>
+    </Assignment>
+  </Assignments>
+</Project>
