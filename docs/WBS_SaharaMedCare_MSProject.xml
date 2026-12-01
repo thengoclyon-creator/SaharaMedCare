@@ -1,0 +1,811 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Project xmlns="http://schemas.microsoft.com/project">
+  <Name>WBS_SaharaMedCare_QL05W.xml</Name>
+  <Title>Cổng thông tin và tra cứu kết quả cận lâm sàng tích hợp AI (SaharaMedCare)</Title>
+  <Manager>Nguyễn Ngọc Khương</Manager>
+  <StartDate>2026-11-17T08:00:00</StartDate>
+  <FinishDate>2027-01-11T17:00:00</FinishDate>
+  <CurrencySymbol>VNĐ</CurrencySymbol>
+  <DefaultStandardRate>30000</DefaultStandardRate>
+  <Tasks>
+    <Task>
+      <UID>1</UID>
+      <ID>1</ID>
+      <Name>Dự án Cổng thông tin &amp; Tra cứu kết quả cận lâm sàng tích hợp AI (SaharaMedCare)</Name>
+      <WBS>0</WBS>
+      <OutlineLevel>0</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT448H0M0S</Duration>
+      <Work>PT448H0M0S</Work>
+      <Notes>Issue Type: Project | Sprint: Sprint 1–8 | Phụ trách: Nhóm 3 - Sahara | Trạng thái: Đang thực hiện</Notes>
+    </Task>
+    <Task>
+      <UID>2</UID>
+      <ID>2</ID>
+      <Name>1. Khảo sát thực tế &amp; Khởi tạo dự án</Name>
+      <WBS>1</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT56H0M0S</Work>
+      <Notes>Issue Type: Epic | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương, Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+    </Task>
+    <Task>
+      <UID>3</UID>
+      <ID>3</ID>
+      <Name>Khảo sát sơ bộ</Name>
+      <WBS>1.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-18T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+    </Task>
+    <Task>
+      <UID>4</UID>
+      <ID>4</ID>
+      <Name>Khảo sát cơ sở hạ tầng &amp; quy trình tiếp nhận bệnh viện</Name>
+      <WBS>1.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-17T08:00:00</Start>
+      <Finish>2026-11-17T17:00:00</Finish>
+      <Duration>PT8H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+    </Task>
+    <Task>
+      <UID>5</UID>
+      <ID>5</ID>
+      <Name>Khảo sát tổ chức sử dụng &amp; ghi nhật ký quan sát thực tế</Name>
+      <WBS>1.1.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-18T08:00:00</Start>
+      <Finish>2026-11-18T17:00:00</Finish>
+      <Duration>PT8H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>6</UID>
+      <ID>6</ID>
+      <Name>Khảo sát chi tiết</Name>
+      <WBS>1.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-18T08:00:00</Start>
+      <Finish>2026-11-20T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>3</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>7</UID>
+      <ID>7</ID>
+      <Name>Phỏng vấn khách hàng (Bệnh nhân, Bác sĩ, KTV) &amp; tra Google/AI chỉ số y khoa</Name>
+      <WBS>1.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-18T08:00:00</Start>
+      <Finish>2026-11-19T17:00:00</Finish>
+      <Duration>PT12H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>4</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>8</UID>
+      <ID>8</ID>
+      <Name>Khảo sát nghiệp vụ &amp; thu thập biểu mẫu (Phiếu chỉ định, Mẫu in Bộ Y tế, BHYT)</Name>
+      <WBS>1.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-19T08:00:00</Start>
+      <Finish>2026-11-20T17:00:00</Finish>
+      <Duration>PT12H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>7</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>9</UID>
+      <ID>9</ID>
+      <Name>Tổng hợp thông tin, vẽ sơ đồ &amp; khởi tạo công cụ</Name>
+      <WBS>1.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 1 | Phụ trách: Ngọc Khương, Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>6</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>10</UID>
+      <ID>10</ID>
+      <Name>Vẽ Sơ đồ tổng quát hệ thống, Sơ đồ nghiệp vụ &amp; Lập Project Charter (M1)</Name>
+      <WBS>1.3.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 1 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>8</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>11</UID>
+      <ID>11</ID>
+      <Name>Thiết lập GitHub (main, develop, feat/*) &amp; Board Jira 8 Sprint</Name>
+      <WBS>1.3.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-21T08:00:00</Start>
+      <Finish>2026-11-23T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 1 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>8</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>12</UID>
+      <ID>12</ID>
+      <Name>2. Phân tích yêu cầu (UML) &amp; Lập kế hoạch ngân sách</Name>
+      <WBS>2</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT40H0M0S</Work>
+      <Notes>Issue Type: Epic | Sprint: Sprint 2 | Phụ trách: Ngọc Khương, Thế Ngọc, Quốc Anh | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>2</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>13</UID>
+      <ID>13</ID>
+      <Name>Thu thập &amp; làm rõ yêu cầu nghiệp vụ</Name>
+      <WBS>2.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-25T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 2 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>10</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>14</UID>
+      <ID>14</ID>
+      <Name>Phân tích &amp; vẽ Use Case Diagram + viết &gt;= 25 User Story (YC01–YC09)</Name>
+      <WBS>2.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-24T08:00:00</Start>
+      <Finish>2026-11-25T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>10</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>15</UID>
+      <ID>15</ID>
+      <Name>Phân tích mô hình luồng dữ liệu &amp; hành vi (UML)</Name>
+      <WBS>2.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-25T08:00:00</Start>
+      <Finish>2026-11-27T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 2 | Phụ trách: Ngọc Khương, Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>13</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>16</UID>
+      <ID>16</ID>
+      <Name>Vẽ Activity Diagram &amp; Sequence Diagram (Tra cứu, Auth JWT, Duyệt Realtime, Hỏi AI)</Name>
+      <WBS>2.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-25T08:00:00</Start>
+      <Finish>2026-11-26T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>17</UID>
+      <ID>17</ID>
+      <Name>Phân tích Relationship Diagram (ERD logic 11 thực thể &amp; khóa ngoại)</Name>
+      <WBS>2.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-25T08:00:00</Start>
+      <Finish>2026-11-26T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>18</UID>
+      <ID>18</ID>
+      <Name>Vẽ Class Diagram (Controllers, Models, Services, Middlewares)</Name>
+      <WBS>2.2.3</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-27T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>17</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>19</UID>
+      <ID>19</ID>
+      <Name>Phân tích kỹ thuật (CSDL, UI/UX, FE, BE, API, AI) &amp; Xây dựng ngân sách</Name>
+      <WBS>2.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 2 | Phụ trách: Ngọc Khương, Thế Ngọc, Quốc Anh | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>15</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>20</UID>
+      <ID>20</ID>
+      <Name>Phân tích quy tắc an toàn y khoa (Guardrails AI), WBS, Risk &amp; Chi phí thật</Name>
+      <WBS>2.3.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>16</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>21</UID>
+      <ID>21</ID>
+      <Name>Phân tích đặc tả RESTful API, Socket.IO &amp; cơ chế Dual-Mode</Name>
+      <WBS>2.3.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>17</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>22</UID>
+      <ID>22</ID>
+      <Name>Phân tích luồng trải nghiệm UI/UX &amp; cấu trúc màn hình React</Name>
+      <WBS>2.3.3</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-26T08:00:00</Start>
+      <Finish>2026-11-28T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>14</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>23</UID>
+      <ID>23</ID>
+      <Name>3. Thiết kế (Cơ sở dữ liệu, UI/UX Figma &amp; Các Module chính)</Name>
+      <WBS>3</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
+      <Work>PT64H0M0S</Work>
+      <Notes>Issue Type: Epic | Sprint: Sprint 2–3 | Phụ trách: Nguyễn Thế Ngọc, Nguyễn Quốc Anh | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>12</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>24</UID>
+      <ID>24</ID>
+      <Name>Thiết kế cơ sở dữ liệu (MySQL 11 bảng)</Name>
+      <WBS>3.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT32H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 2 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>17</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>25</UID>
+      <ID>25</ID>
+      <Name>Xác định bảng dữ liệu, trường dữ liệu, khóa chính, khóa ngoại &amp; ràng buộc (schema.sql)</Name>
+      <WBS>3.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-29T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>17</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>26</UID>
+      <ID>26</ID>
+      <Name>Thiết kế kiến trúc phân tầng Backend (Routes-Controllers-Sockets) &amp; Frontend</Name>
+      <WBS>3.1.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-29T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT16H0M0S</Duration>
+      <Work>PT8H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>25</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>27</UID>
+      <ID>27</ID>
+      <Name>Thiết kế UI/UX (Figma) &amp; Thiết kế các Module chính</Name>
+      <WBS>3.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT64H0M0S</Duration>
+      <Work>PT64H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 2–3 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>22</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>28</UID>
+      <ID>28</ID>
+      <Name>Thiết kế Figma Module Tra cứu, Range Bar 3 vùng, Risk Card &amp; AuthModal (M2)</Name>
+      <WBS>3.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-27T08:00:00</Start>
+      <Finish>2026-11-30T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>22</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>29</UID>
+      <ID>29</ID>
+      <Name>Thiết kế Figma Module CĐHA, Mẫu in Bộ Y tế, Widget AI &amp; Portal Bác sĩ</Name>
+      <WBS>3.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-11-29T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT48H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 2–3 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>28</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>30</UID>
+      <ID>30</ID>
+      <Name>4. Thực thi / Xây dựng phần mềm (Code CSDL, Backend, Frontend &amp; AI)</Name>
+      <WBS>4</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT208H0M0S</Duration>
+      <Work>PT208H0M0S</Work>
+      <Notes>Issue Type: Epic | Sprint: Sprint 3–6 | Phụ trách: Nguyễn Thế Ngọc, Nguyễn Quốc Anh | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>23</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>31</UID>
+      <ID>31</ID>
+      <Name>Xây dựng cơ sở dữ liệu &amp; Hạ tầng Backend Dual-Mode</Name>
+      <WBS>4.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT32H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 3 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>24</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>32</UID>
+      <ID>32</ID>
+      <Name>Xây dựng bảng, khóa ngoại, seed 5 hồ sơ mẫu &amp; cơ chế tự dò cổng MySQL 3306/3307</Name>
+      <WBS>4.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-04T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT20H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 3 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>25</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>33</UID>
+      <ID>33</ID>
+      <Name>Xây dựng các Module Backend (API, Auth JWT, Socket.IO &amp; Gemini AI)</Name>
+      <WBS>4.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-04T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT144H0M0S</Duration>
+      <Work>PT144H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 3–5 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>31</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>34</UID>
+      <ID>34</ID>
+      <Name>Xây dựng truy vấn API Tra cứu, Bảng giá BHYT, Bác sĩ &amp; Socket.IO Server</Name>
+      <WBS>4.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-04T08:00:00</Start>
+      <Finish>2026-12-07T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 3 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>32</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>35</UID>
+      <ID>35</ID>
+      <Name>Xây dựng Module Xác thực JWT, Phân quyền Bác sĩ &amp; API ghi/duyệt phiếu</Name>
+      <WBS>4.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-12T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT20H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 4 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>34</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>36</UID>
+      <ID>36</ID>
+      <Name>Tích hợp Google Gemini API thật vào Chatbot kèm Guardrails &amp; lưu log ai_chat_*</Name>
+      <WBS>4.2.3</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 4–5 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>34</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>37</UID>
+      <ID>37</ID>
+      <Name>Xây dựng các Module Frontend (React 19, Giao diện, Thông báo &amp; Socket Client)</Name>
+      <WBS>4.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT208H0M0S</Duration>
+      <Work>PT208H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 3–6 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>27</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>38</UID>
+      <ID>38</ID>
+      <Name>Xây dựng giao diện &amp; chức năng Tra cứu, Range Bar 3 vùng, Risk Card, Bảng giá BHYT</Name>
+      <WBS>4.3.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-01T08:00:00</Start>
+      <Finish>2026-12-07T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 3 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>28</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>39</UID>
+      <ID>39</ID>
+      <Name>Xây dựng Module Xem ảnh CĐHA, Mẫu in Bộ Y tế, AuthModal &amp; AIChatbotWidget</Name>
+      <WBS>4.3.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-08T08:00:00</Start>
+      <Finish>2026-12-14T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 4 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>38</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>40</UID>
+      <ID>40</ID>
+      <Name>Xây dựng Portal Bác sĩ/KTV (nhập chỉ số, ảnh CĐHA, duyệt phiếu COMPLETED)</Name>
+      <WBS>4.3.3</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 5 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>39</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>41</UID>
+      <ID>41</ID>
+      <Name>Xây dựng thông báo Realtime (socket.io-client) &amp; Kiểm tra dành cho nhà phát triển</Name>
+      <WBS>4.3.4</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-22T08:00:00</Start>
+      <Finish>2026-12-26T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 6 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>40</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>42</UID>
+      <ID>42</ID>
+      <Name>5. Kiểm thử (Tool Automation + Manual Test + Kiểm thử AI + UAT)</Name>
+      <WBS>5</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT168H0M0S</Duration>
+      <Work>PT168H0M0S</Work>
+      <Notes>Issue Type: Epic | Sprint: Sprint 4–7 | Phụ trách: Ngọc Khương, Thế Ngọc, Quốc Anh | Trạng thái: Đang làm</Notes>
+      <PredecessorLink><PredecessorUID>30</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>43</UID>
+      <ID>43</ID>
+      <Name>Xây dựng dữ liệu kiểm thử &amp; Lựa chọn công cụ kiểm thử</Name>
+      <WBS>5.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT56H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 4–5 | Phụ trách: Ngọc Khương, Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>35</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>44</UID>
+      <ID>44</ID>
+      <Name>[Bằng Tool] Viết &amp; chạy api-test.js (17 test cases), Postman &amp; Chrome Lighthouse</Name>
+      <WBS>5.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-15T08:00:00</Start>
+      <Finish>2026-12-21T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 4–5 | Phụ trách: Nguyễn Ngọc Khương, Nguyễn Thế Ngọc | Trạng thái: Đã xong</Notes>
+      <PredecessorLink><PredecessorUID>35</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>45</UID>
+      <ID>45</ID>
+      <Name>Kiểm chứng module chức năng &amp; Thử nghiệm hệ thống thông tin</Name>
+      <WBS>5.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-22T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT112H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 6–7 | Phụ trách: Ngọc Khương, Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>43</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>46</UID>
+      <ID>46</ID>
+      <Name>[Bằng Tay] Kiểm thử phân quyền JWT (Luật BVDLCN 2025) &amp; &gt;= 20 kịch bản Range Bar</Name>
+      <WBS>5.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-22T08:00:00</Start>
+      <Finish>2026-12-28T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 6 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>44</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>47</UID>
+      <ID>47</ID>
+      <Name>[Bằng Tay] Kiểm thử Chatbot AI với bộ 40 câu hỏi thực tế (chính xác &gt;= 80%, &lt;= 5s)</Name>
+      <WBS>5.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 7 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>36</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>48</UID>
+      <ID>48</ID>
+      <Name>[Bằng Tay] Tổ chức UAT &gt;= 10 người dùng đại diện trên bản live VPS (Mốc M5)</Name>
+      <WBS>5.2.3</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-02T08:00:00</Start>
+      <Finish>2027-01-04T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 7 | Phụ trách: Nguyễn Ngọc Khương, Nguyễn Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>51</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>49</UID>
+      <ID>49</ID>
+      <Name>6. Triển khai (Deploy VPS), Xây dựng tài liệu &amp; Nghiệm thu bàn giao</Name>
+      <WBS>6</WBS>
+      <OutlineLevel>1</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT112H0M0S</Duration>
+      <Work>PT112H0M0S</Work>
+      <Notes>Issue Type: Epic | Sprint: Sprint 7–8 | Phụ trách: Thế Ngọc, Quốc Anh, Ngọc Khương | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>42</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>50</UID>
+      <ID>50</ID>
+      <Name>Cài đặt phần mềm &amp; Triển khai môi trường Production (VPS)</Name>
+      <WBS>6.1</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 7 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>41</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>51</UID>
+      <ID>51</ID>
+      <Name>Cấu hình VPS Ubuntu sinh viên, MySQL 8, Nginx, PM2, Domain &amp; SSL HTTPS (v1.0-rc)</Name>
+      <WBS>6.1.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2026-12-29T08:00:00</Start>
+      <Finish>2026-12-31T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT24H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 7 | Phụ trách: Nguyễn Thế Ngọc | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>41</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>52</UID>
+      <ID>52</ID>
+      <Name>Nhận góp ý phản hồi, Khắc phục lỗi &amp; Xây dựng tài liệu</Name>
+      <WBS>6.2</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-09T17:00:00</Finish>
+      <Duration>PT40H0M0S</Duration>
+      <Work>PT40H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 8 | Phụ trách: Thế Ngọc, Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>48</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>53</UID>
+      <ID>53</ID>
+      <Name>Khắc phục lỗi sau UAT, tối ưu hiệu năng &amp; phát hành GitHub Release tag v1.0</Name>
+      <WBS>6.2.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-07T17:00:00</Finish>
+      <Duration>PT24H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 8 | Phụ trách: Nguyễn Thế Ngọc, Nguyễn Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>48</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>54</UID>
+      <ID>54</ID>
+      <Name>Xây dựng tài liệu kỹ thuật (Admin) &amp; Tài liệu hướng dẫn sử dụng (Bệnh nhân/BS)</Name>
+      <WBS>6.2.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-06T08:00:00</Start>
+      <Finish>2027-01-09T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT12H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 8 | Phụ trách: Nguyễn Thế Ngọc, Nguyễn Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>53</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>55</UID>
+      <ID>55</ID>
+      <Name>Đánh giá công việc, Truyền thông &amp; Nghiệm thu (Mốc M6)</Name>
+      <WBS>6.3</WBS>
+      <OutlineLevel>2</OutlineLevel>
+      <Summary>1</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT56H0M0S</Work>
+      <Notes>Issue Type: Story | Sprint: Sprint 8 | Phụ trách: Quốc Anh, Ngọc Khương | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>48</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>56</UID>
+      <ID>56</ID>
+      <Name>Thiết kế Slide thuyết trình &amp; Quay Video Demo (5–7 phút) đầy đủ luồng nghiệp vụ</Name>
+      <WBS>6.3.1</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-08T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT32H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 8 | Phụ trách: Nguyễn Quốc Anh | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>53</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+    <Task>
+      <UID>57</UID>
+      <ID>57</ID>
+      <Name>Đối chiếu kết quả (EVM), Báo cáo cuối kỳ &amp; Nghiệm thu bảo vệ đồ án (11/01/2027)</Name>
+      <WBS>6.3.2</WBS>
+      <OutlineLevel>3</OutlineLevel>
+      <Summary>0</Summary>
+      <Start>2027-01-05T08:00:00</Start>
+      <Finish>2027-01-11T17:00:00</Finish>
+      <Duration>PT56H0M0S</Duration>
+      <Work>PT16H0M0S</Work>
+      <Notes>Issue Type: Task | Sprint: Sprint 8 | Phụ trách: Nguyễn Ngọc Khương | Trạng thái: Chưa làm</Notes>
+      <PredecessorLink><PredecessorUID>48</PredecessorUID><Type>1</Type></PredecessorLink>
+    </Task>
+  </Tasks>
+  <Resources>
+    <Resource><UID>1</UID><ID>1</ID><Name>Nguyễn Ngọc Khương</Name><Initials>NK</Initials><StandardRate>30000</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+    <Resource><UID>2</UID><ID>2</ID><Name>Nguyễn Thế Ngọc</Name><Initials>TN</Initials><StandardRate>30000</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+    <Resource><UID>3</UID><ID>3</ID><Name>Nguyễn Quốc Anh</Name><Initials>QA</Initials><StandardRate>30000</StandardRate><StandardRateFormat>2</StandardRateFormat></Resource>
+  </Resources>
+</Project>
