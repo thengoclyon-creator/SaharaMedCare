@@ -1,14 +1,47 @@
-﻿/** @type {import('tailwindcss').Config} */
+/** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
-  theme: { extend: {
-    colors: {
-      clinical: '#F4F7FA',
-      medical: { primary: '#005B9F', secondary: '#0D9488', success: '#047857', warning: '#B45309', danger: '#B91C1C', surface: '#FFFFFF', background: '#F4F7FA', border: '#E2E8F0' },
-      brand: { 50: '#EFF6FF', 100: '#DBEAFE', 200: '#BFDBFE', 300: '#93C5FD', 400: '#60A5FA', 500: '#0284C7', 600: '#005B9F', 700: '#004B83', 800: '#0F3B5D', 900: '#0F172A' }
+  theme: {
+    extend: {
+      colors: {
+        clinical: '#F6F9FC',
+        brand: {
+          DEFAULT: '#0066CC',
+          50: '#E8F5FF',
+          100: '#D1E8FF',
+          200: '#B3D8FF',
+          500: '#0066CC',
+          600: '#0066CC',
+          700: '#0052A3',
+          800: '#003E7D',
+        },
+        teal: {
+          DEFAULT: '#00A896',
+          soft: '#E5F7F2',
+        },
+        ink: {
+          DEFAULT: '#172B45',
+          muted: '#667A91',
+        },
+        line: '#DEE8F2',
+        surface: {
+          DEFAULT: '#FFFFFF',
+          subtle: '#F6F9FC',
+          table: '#F2F7FC',
+        },
+        status: {
+          successBg: '#E8F7ED',
+          successText: '#1A995C',
+          warningBg: '#FFF5D9',
+          warningText: '#BF780A',
+          dangerBg: '#FFEBEB',
+          dangerText: '#C73838',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+      },
     },
-    fontFamily: { sans: ['Be Vietnam Pro', 'system-ui', 'sans-serif'], display: ['Outfit', 'Be Vietnam Pro', 'sans-serif'] },
-    boxShadow: { glass: '0 1px 3px rgba(15,23,42,.06), 0 8px 24px rgba(15,23,42,.035)', neon: '0 1px 3px rgba(15,23,42,.08)' }
-  } },
-  plugins: []
+  },
+  plugins: [],
 };
